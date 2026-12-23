@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نمد | پوشاک مدرن</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.theme==="light")document.documentElement.classList.add("light")}catch(e){}</script>
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <div class="links"><a href="#collection">تازه‌ها</a><a href="#collection">کالکشن</a><a href="#journal">مجله</a><a href="#story">داستان نمد</a></div>
+    <a class="logo" href="#"><img src="images/logo.png" alt="نمد"></a>
+    <div class="tools">
+      <button type="button" class="icon theme" aria-label="تغییر به حالت روشن" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button>
+      <button type="button" class="icon" aria-label="جستجو"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <button type="button" id="bag" class="bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V7a3 3 0 0 1 6 0v1"/></svg><span>سبد</span><b>۰</b></button>
+      <button type="button" class="burger" aria-label="منو" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </nav>
+  <div class="menu"><a href="#collection">کالکشن</a><a href="#journal">مجله</a><a href="#story">داستان نمد</a></div>
+  <h1 class="brand"><span aria-label="نمد">نـــــمـــــد</span></h1>
+  <figure class="ph model"><img src="images/hero.png" alt="مدل با پالتوی بلند مشکی"></figure>
+  <p class="side small">پوشاک مدرن<br>برای فردایی<br>آرام‌تر</p>
+  <div class="slogan">
+    <h2>قانونِ<br>خودت را<br>بپوش.</h2>
+    <p class="small">نگاهی آگاهانه‌تر به استایل.</p>
+    <a class="more" href="#collection">خرید کالکشن</a>
+  </div>
+</header>
+
+<section class="journal" id="journal">
+  <article><figure class="ph"><img src="images/j1.jpg" alt="نیم‌رخ"></figure><div><small>۰۱<br>آدم‌ها</small><h3>نگاهی<br>متفاوت</h3><a class="more" href="#">ادامه مطلب</a></div></article>
+  <article><figure class="ph"><img src="images/j2.jpg" alt="سنگ مرمر"></figure><div><small>۰۲<br>مجله</small><h3>زیباییِ<br>سادگی</h3><a class="more" href="#">ادامه مطلب</a></div></article>
+  <article><figure class="ph"><img src="images/j3.jpg" alt="گلدان و ارکیده"></figure><div><small>۰۳<br>فرهنگ</small><h3>اشیایی برای<br>زندگی آرام</h3><a class="more" href="#">ادامه مطلب</a></div></article>
+</section>
+
+<section class="collection" id="collection">
+  <div class="head"><h2>کالکشن</h2><a class="more" href="#">مشاهده همه</a></div>
+  <div class="grid">
+    <div><figure class="ph"><img src="images/c1.jpg" alt="پالتو"></figure><p>پالتو و کت <a class="more" href="#">کاوش</a></p></div>
+    <div><figure class="ph"><img src="images/c2.jpg" alt="بافت"></figure><p>بافت <a class="more" href="#">کاوش</a></p></div>
+    <div><figure class="ph"><img src="images/c3.jpg" alt="پالتوی مردانه"></figure><p>مردانه <a class="more" href="#">کاوش</a></p></div>
+  </div>
+</section>
+
+<footer class="story" id="story">
+  <figure class="ph"><img src="images/portrait.jpg" alt="پرتره"></figure>
+  <p class="side small">همان انسان<br>معیاری<br>دیگر</p>
+  <div class="slogan">
+    <h2>اعتمادِ<br>بی‌صدا.</h2>
+    <p class="small">لباس‌هایی ماندگار برای فردایی روشن‌تر.</p>
+    <a class="more" href="#">کشف نمد</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
